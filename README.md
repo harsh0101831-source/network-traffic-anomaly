@@ -36,7 +36,7 @@ This project trains a Random Forest classifier to distinguish normal network tra
 ## Project structure
 
 ```
-network-traffic-anomaly/
+NetGuard/
 ├── app/
 │   ├── main.py              # FastAPI app and routes
 │   ├── schemas.py           # Pydantic input schema
@@ -62,8 +62,8 @@ network-traffic-anomaly/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/harsh0101831-source/network-traffic-anomaly.git
-cd network-traffic-anomaly
+git clone https://github.com/harsh0101831-source/NetGuard.git
+cd NetGuard
 ```
 
 **2. Create and activate a virtual environment**
