@@ -247,3 +247,11 @@ print(f"Encoders saved to {MODEL_DIR / 'label_encoders.pkl'}")
 
 joblib.dump(list(X.columns), MODEL_DIR / "feature_columns.pkl")
 print(f"Feature column order saved to {MODEL_DIR / 'feature_columns.pkl'}")
+
+joblib.dump(encoders["attack"], MODEL_DIR / "target_encoder.pkl")
+print(f"Target encoder saved to {MODEL_DIR / 'target_encoder.pkl'}")
+
+#print(y_train.unique())        # if y_train is a pandas Series
+# or
+print(set(y_train))            # if it's a numpy array/list
+

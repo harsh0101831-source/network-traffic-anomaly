@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
-venv/
+myenv/
 .env
 .ipynb_checkpoints/
+history.db
