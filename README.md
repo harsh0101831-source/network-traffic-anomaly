@@ -1,4 +1,4 @@
-# Network Traffic Anomaly Detection
+# NetGuard — Network Traffic Anomaly Detection
 
 A machine learning system that detects and classifies network intrusions using the NSL-KDD dataset, served through a FastAPI backend with a live prediction dashboard.
 
